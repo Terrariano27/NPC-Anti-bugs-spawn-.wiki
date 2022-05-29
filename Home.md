@@ -18,7 +18,7 @@ v0.3: Added more NPC items (Merchant and Demolitionist) and name changed
 v0.4: A lot of money recipe is now made without platinum coins and with 1 more gold and now all recipes are made in workbenches
 
 0.5: A lot of money recipe is now made with less diamonds (20 -> 5).
----------------------
+
 
 
 
